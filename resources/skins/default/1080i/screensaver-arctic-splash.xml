@@ -14,19 +14,19 @@
                 <height>100%</height>
                 <control type="image">
                     <description>Sky</description>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
+                    <aspectratio>stretch</aspectratio>
                     <texture colordiffuse="ffffffff" background="true">$INFO[Window.Property(ArcticSplash.Sky)]</texture>
                     <fadetime>400</fadetime>
-                    <width>1920</width>
-                    <height>1080</height>
+                    <width>100%</width>
+                    <height>100%</height>
                 </control>
                 <control type="image">
                     <description>Sun/Moon</description>
                     <aspectratio align="center" aligny="center">scale</aspectratio>
                     <texture colordiffuse="ffffffff" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/02-sun-moon/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
                     <fadetime>400</fadetime>
-                    <width>1920</width>
-                    <height>1080</height>
+                    <width>100%</width>
+                    <height>100%</height>
                 </control>
                 <control type="group">
                     <visible>true</visible>
@@ -259,8 +259,8 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
@@ -271,8 +271,8 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
                 <control type="group">
@@ -286,8 +286,8 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
@@ -298,51 +298,56 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
                 <control type="image">
                     <description>Sunset/Sunrise</description>
+                    <visible>[[Integer.IsGreater(Window.Property(ArcticSplash.Hour),499) + Integer.IsLess(Window.Property(ArcticSplash.Hour),800)] | [Integer.IsGreater(Window.Property(ArcticSplash.Hour),1699) + Integer.IsLess(Window.Property(ArcticSplash.Hour),2000)]]</visible>
                     <aspectratio align="center" aligny="center">scale</aspectratio>
                     <texture colordiffuse="ffffffff" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/04-sunset-sunrise/$INFO[Window.Property(ArcticSplash.GlowHour)].webp</texture>
                     <fadetime>400</fadetime>
-                    <width>1920</width>
-                    <height>1080</height>
+                    <width>100%</width>
+                    <height>100%</height>
                 </control>
                 <control type="image">
                     <description>Mountains</description>
                     <aspectratio align="center" aligny="center">scale</aspectratio>
                     <texture colordiffuse="ffffffff" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/05-mountains/$INFO[Window.Property(ArcticSplash.Season)].webp</texture>
                     <fadetime>400</fadetime>
-                    <width>1920</width>
-                    <height>1080</height>
+                    <width>100%</width>
+                    <height>100%</height>
                 </control>
-                <control type="image">
-                    <description>Lake</description>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/fuji/lake.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/06-lake/$INFO[Window.Property(ArcticSplash.Season)]/$INFO[Window.Property(ArcticSplash.BaseWeather)]/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
-                    <fadetime>400</fadetime>
-                    <width>1920</width>
-                    <height>1080</height>
-                </control>
-                <control type="image">
-                    <description>Alternating horizontal lake ripples</description>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/fuji/lake-odd.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/06-lake/$INFO[Window.Property(ArcticSplash.Season)]/$INFO[Window.Property(ArcticSplash.BaseWeather)]/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
-                    <fadetime>400</fadetime>
-                    <animation effect="slide" start="-3,0" end="3,0" time="2300" tween="sine" easing="inout" pulse="true" condition="true" reversible="false">Conditional</animation>
-                    <width>1920</width>
-                    <height>1080</height>
-                </control>
-                <control type="image">
-                    <description>Alternating horizontal lake ripples</description>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/fuji/lake-even.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/06-lake/$INFO[Window.Property(ArcticSplash.Season)]/$INFO[Window.Property(ArcticSplash.BaseWeather)]/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
-                    <fadetime>400</fadetime>
-                    <animation effect="slide" start="3,0" end="-3,0" time="2300" tween="sine" easing="inout" pulse="true" condition="true" reversible="false">Conditional</animation>
-                    <width>1920</width>
-                    <height>1080</height>
+                <control type="group">
+                    <top>660</top>
+                    <height>420</height>
+                    <control type="image">
+                        <description>Lake</description>
+                        <aspectratio>stretch</aspectratio>
+                        <texture background="true">special://home/addons/resource.images.arctic.splash/resources/layers/06-lake/$INFO[Window.Property(ArcticSplash.Season)]/$INFO[Window.Property(ArcticSplash.BaseWeather)]/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
+                        <fadetime>400</fadetime>
+                        <width>100%</width>
+                        <height>100%</height>
+                    </control>
+                    <control type="image">
+                        <description>Alternating horizontal lake ripples</description>
+                        <aspectratio>stretch</aspectratio>
+                        <texture diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/fuji/lake-odd.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/06-lake/$INFO[Window.Property(ArcticSplash.Season)]/$INFO[Window.Property(ArcticSplash.BaseWeather)]/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
+                        <fadetime>400</fadetime>
+                        <animation effect="slide" start="-3,0" end="3,0" time="2300" tween="sine" easing="inout" pulse="true" condition="true" reversible="false">Conditional</animation>
+                        <width>100%</width>
+                        <height>100%</height>
+                    </control>
+                    <control type="image">
+                        <description>Alternating horizontal lake ripples</description>
+                        <aspectratio>stretch</aspectratio>
+                        <texture diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/fuji/lake-even.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/06-lake/$INFO[Window.Property(ArcticSplash.Season)]/$INFO[Window.Property(ArcticSplash.BaseWeather)]/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
+                        <fadetime>400</fadetime>
+                        <animation effect="slide" start="3,0" end="-3,0" time="2300" tween="sine" easing="inout" pulse="true" condition="true" reversible="false">Conditional</animation>
+                        <width>100%</width>
+                        <height>100%</height>
+                    </control>
                 </control>
                 <control type="group">
                     <visible>true</visible>
@@ -565,57 +570,61 @@
                     </control>
                 </control>
                 <control type="group">
-                    <visible>[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]] + ![[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]</visible>
-                    <control type="image">
-                        <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/fuji/lake.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/06-lake/$INFO[Window.Property(ArcticSplash.Season)]/thunderstorm/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
-                        <fadetime>400</fadetime>
-                        <animation type="Conditional" condition="[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]] + ![[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]" reversible="false" loop="true">
-                            <effect type="fade" start="0" end="100" time="30" delay="1200" />
-                            <effect type="fade" start="100" end="0" time="220" delay="1250" />
-                            <effect type="fade" start="100" end="100" time="10000" />
-                        </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                    <top>660</top>
+                    <height>420</height>
+                    <control type="group">
+                        <visible>[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]] + ![[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]</visible>
+                        <control type="image">
+                            <aspectratio align="center" aligny="center">scale</aspectratio>
+                            <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/06-lake/$INFO[Window.Property(ArcticSplash.Season)]/thunderstorm/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
+                            <fadetime>400</fadetime>
+                            <animation type="Conditional" condition="[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]] + ![[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]" reversible="false" loop="true">
+                                <effect type="fade" start="0" end="100" time="30" delay="1200" />
+                                <effect type="fade" start="100" end="0" time="220" delay="1250" />
+                                <effect type="fade" start="100" end="100" time="10000" />
+                            </animation>
+                            <width>100%</width>
+                            <height>100%</height>
+                        </control>
+                        <control type="image">
+                            <aspectratio align="center" aligny="center">scale</aspectratio>
+                            <texture colordiffuse="b3ffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/06-lake/$INFO[Window.Property(ArcticSplash.Season)]/thunderstorm/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
+                            <fadetime>400</fadetime>
+                            <animation type="Conditional" condition="[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]] + ![[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]" reversible="false" loop="true">
+                                <effect type="fade" start="0" end="100" time="30" delay="1480" />
+                                <effect type="fade" start="100" end="0" time="220" delay="1530" />
+                                <effect type="fade" start="100" end="100" time="10000" />
+                            </animation>
+                            <width>100%</width>
+                            <height>100%</height>
+                        </control>
                     </control>
-                    <control type="image">
-                        <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="b3ffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/fuji/lake.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/06-lake/$INFO[Window.Property(ArcticSplash.Season)]/thunderstorm/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
-                        <fadetime>400</fadetime>
-                        <animation type="Conditional" condition="[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]] + ![[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]" reversible="false" loop="true">
-                            <effect type="fade" start="0" end="100" time="30" delay="1480" />
-                            <effect type="fade" start="100" end="0" time="220" delay="1530" />
-                            <effect type="fade" start="100" end="100" time="10000" />
-                        </animation>
-                        <width>1920</width>
-                        <height>1080</height>
-                    </control>
-                </control>
-                <control type="group">
-                    <visible>[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]] + [[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]</visible>
-                    <control type="image">
-                        <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/fuji/lake.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/06-lake/$INFO[Window.Property(ArcticSplash.Season)]/thunderstorm/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
-                        <fadetime>400</fadetime>
-                        <animation type="Conditional" condition="[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]] + [[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]" reversible="false" loop="true">
-                            <effect type="fade" start="0" end="100" time="30" delay="1200" />
-                            <effect type="fade" start="100" end="0" time="220" delay="1250" />
-                            <effect type="fade" start="100" end="100" time="5000" />
-                        </animation>
-                        <width>1920</width>
-                        <height>1080</height>
-                    </control>
-                    <control type="image">
-                        <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="b3ffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/fuji/lake.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/06-lake/$INFO[Window.Property(ArcticSplash.Season)]/thunderstorm/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
-                        <fadetime>400</fadetime>
-                        <animation type="Conditional" condition="[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]] + [[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]" reversible="false" loop="true">
-                            <effect type="fade" start="0" end="100" time="30" delay="1480" />
-                            <effect type="fade" start="100" end="0" time="220" delay="1530" />
-                            <effect type="fade" start="100" end="100" time="5000" />
-                        </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                    <control type="group">
+                        <visible>[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]] + [[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]</visible>
+                        <control type="image">
+                            <aspectratio align="center" aligny="center">scale</aspectratio>
+                            <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/06-lake/$INFO[Window.Property(ArcticSplash.Season)]/thunderstorm/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
+                            <fadetime>400</fadetime>
+                            <animation type="Conditional" condition="[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]] + [[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]" reversible="false" loop="true">
+                                <effect type="fade" start="0" end="100" time="30" delay="1200" />
+                                <effect type="fade" start="100" end="0" time="220" delay="1250" />
+                                <effect type="fade" start="100" end="100" time="5000" />
+                            </animation>
+                            <width>100%</width>
+                            <height>100%</height>
+                        </control>
+                        <control type="image">
+                            <aspectratio align="center" aligny="center">scale</aspectratio>
+                            <texture colordiffuse="b3ffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/06-lake/$INFO[Window.Property(ArcticSplash.Season)]/thunderstorm/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
+                            <fadetime>400</fadetime>
+                            <animation type="Conditional" condition="[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]] + [[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]" reversible="false" loop="true">
+                                <effect type="fade" start="0" end="100" time="30" delay="1480" />
+                                <effect type="fade" start="100" end="0" time="220" delay="1530" />
+                                <effect type="fade" start="100" end="100" time="5000" />
+                            </animation>
+                            <width>100%</width>
+                            <height>100%</height>
+                        </control>
                     </control>
                 </control>
                 <control type="image">
@@ -623,17 +632,17 @@
                     <aspectratio align="center" aligny="center">scale</aspectratio>
                     <texture colordiffuse="ffffffff" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/07-trees/$INFO[Window.Property(ArcticSplash.Season)].webp</texture>
                     <fadetime>400</fadetime>
-                    <width>1920</width>
-                    <height>1080</height>
+                    <width>100%</width>
+                    <height>100%</height>
                 </control>
                 <control type="image">
                     <description>Conditions</description>
-                    <visible>![String.IsEqual(Window.Property(ArcticSplash.Weather),rain) | [String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]] | [String.IsEqual(Window.Property(ArcticSplash.Weather),heavyrain) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]] + ![String.IsEqual(Window.Property(ArcticSplash.Weather),snow)] + ![String.IsEqual(Window.Property(ArcticSplash.Weather),hazy)]</visible>
+                    <visible>[String.IsEqual(Window.Property(ArcticSplash.Weather),cloud) | [String.IsEqual(Window.Property(ArcticSplash.Weather),windy)]]</visible>
                     <aspectratio align="center" aligny="center">scale</aspectratio>
                     <texture colordiffuse="ffffffff" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/08-conditions/$INFO[Window.Property(ArcticSplash.BaseWeather)]/$INFO[Window.Property(ArcticSplash.ConditionsHour)].webp</texture>
                     <fadetime>400</fadetime>
-                    <width>1920</width>
-                    <height>1080</height>
+                    <width>100%</width>
+                    <height>100%</height>
                 </control>
                 <control type="group">
                     <visible>String.IsEqual(Window.Property(ArcticSplash.Weather),hazy)</visible>
@@ -678,11 +687,12 @@
                 </control>
                 <control type="image">
                     <description>Time</description>
+                    <visible>![Integer.IsGreater(Window.Property(ArcticSplash.Hour),799) + Integer.IsLess(Window.Property(ArcticSplash.Hour),1700)]</visible>
                     <aspectratio align="center" aligny="center">scale</aspectratio>
                     <texture colordiffuse="ffffffff" background="true">$INFO[Window.Property(ArcticSplash.TimeTexture)]</texture>
                     <fadetime>400</fadetime>
-                    <width>1920</width>
-                    <height>1080</height>
+                    <width>100%</width>
+                    <height>100%</height>
                 </control>
                 <control type="group">
                     <visible>[true] + ![String.IsEqual(Window.Property(ArcticSplash.Weather),rain) | [String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]] | [String.IsEqual(Window.Property(ArcticSplash.Weather),heavyrain) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]] + ![String.IsEqual(Window.Property(ArcticSplash.Weather),snow)] + ![[String.IsEqual(Window.Property(ArcticSplash.Weather),windy)]]</visible>
@@ -1867,8 +1877,8 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
@@ -1879,8 +1889,8 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
                 <control type="group">
@@ -1894,8 +1904,8 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
@@ -1906,8 +1916,8 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
                 <control type="group">
@@ -2720,18 +2730,22 @@
         <control type="group">
             <visible>[[String.IsEqual(Window.Property(ArcticSplash.Scene),tokyo)]]</visible>
             <control type="image">
+                <visible>true</visible>
+                <left>0</left>
                 <top>0</top>
                 <width>1920</width>
                 <height>1080</height>
-                <aspectratio align="center" aligny="center">scale</aspectratio>
+                <aspectratio>stretch</aspectratio>
                 <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/01-sky/$INFO[Window.Property(ArcticSplash.SkyHour)].jpg</texture>
                 <fadetime>400</fadetime>
             </control>
             <control type="image">
+                <visible>true</visible>
+                <left>0</left>
                 <top>0</top>
                 <width>1920</width>
                 <height>1080</height>
-                <aspectratio align="center" aligny="center">scale</aspectratio>
+                <aspectratio>stretch</aspectratio>
                 <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/02-sun-moon/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
                 <fadetime>400</fadetime>
             </control>
@@ -2971,8 +2985,8 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
@@ -2983,8 +2997,8 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
                 <control type="group">
@@ -2998,8 +3012,8 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
@@ -3010,16 +3024,18 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
             </control>
             <control type="image">
+                <visible>[[[Integer.IsGreater(Window.Property(ArcticSplash.Hour),499) + Integer.IsLess(Window.Property(ArcticSplash.Hour),800)] | [Integer.IsGreater(Window.Property(ArcticSplash.Hour),1699) + Integer.IsLess(Window.Property(ArcticSplash.Hour),2000)]]]</visible>
+                <left>0</left>
                 <top>0</top>
                 <width>1920</width>
                 <height>1080</height>
-                <aspectratio align="center" aligny="center">scale</aspectratio>
+                <aspectratio>stretch</aspectratio>
                 <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/layers/04-sunset-sunrise/$INFO[Window.Property(ArcticSplash.GlowHour)].webp</texture>
                 <fadetime>400</fadetime>
             </control>
@@ -3028,27 +3044,33 @@
                 <animation effect="fade" start="0" end="100" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Visible</animation>
                 <animation effect="fade" start="100" end="0" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Hidden</animation>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/tokyo/scenery/spring.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/tokyo/layers/05-scenery-v5/spring/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/tokyo/layers/05-scenery-v5/spring/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>[[![Integer.IsGreater(Window.Property(ArcticSplash.Hour),99) + Integer.IsLess(Window.Property(ArcticSplash.Hour),500)] + ![Integer.IsGreater(Window.Property(ArcticSplash.Hour),699) + Integer.IsLess(Window.Property(ArcticSplash.Hour),1800)]]]</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
+                    <aspectratio>stretch</aspectratio>
                     <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/tokyo/layers/09-lights-v2/spring/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>![[String.IsEqual(Window.Property(ArcticSplash.Weather),clear) | String.IsEqual(Window.Property(ArcticSplash.Weather),partlycloudy)]]</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/shared/conditions/$INFO[Window.Property(ArcticSplash.Conditions)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="$INFO[Window.Property(ArcticSplash.ConditionsColor)]" diffuse="" background="true">special://home/addons/screensaver.arctic.splash/resources/media/white.png</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="group">
@@ -3098,27 +3120,33 @@
                 <animation effect="fade" start="0" end="100" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Visible</animation>
                 <animation effect="fade" start="100" end="0" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Hidden</animation>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/tokyo/scenery/summer.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/tokyo/layers/05-scenery-v5/summer/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/tokyo/layers/05-scenery-v5/summer/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>[[![Integer.IsGreater(Window.Property(ArcticSplash.Hour),99) + Integer.IsLess(Window.Property(ArcticSplash.Hour),500)] + ![Integer.IsGreater(Window.Property(ArcticSplash.Hour),699) + Integer.IsLess(Window.Property(ArcticSplash.Hour),1800)]]]</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
+                    <aspectratio>stretch</aspectratio>
                     <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/tokyo/layers/09-lights-v2/summer/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>![[String.IsEqual(Window.Property(ArcticSplash.Weather),clear) | String.IsEqual(Window.Property(ArcticSplash.Weather),partlycloudy)]]</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/shared/conditions/$INFO[Window.Property(ArcticSplash.Conditions)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="$INFO[Window.Property(ArcticSplash.ConditionsColor)]" diffuse="" background="true">special://home/addons/screensaver.arctic.splash/resources/media/white.png</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="group">
@@ -3168,27 +3196,33 @@
                 <animation effect="fade" start="0" end="100" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Visible</animation>
                 <animation effect="fade" start="100" end="0" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Hidden</animation>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/tokyo/scenery/autumn.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/tokyo/layers/05-scenery-v5/autumn/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/tokyo/layers/05-scenery-v5/autumn/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>[[![Integer.IsGreater(Window.Property(ArcticSplash.Hour),99) + Integer.IsLess(Window.Property(ArcticSplash.Hour),500)] + ![Integer.IsGreater(Window.Property(ArcticSplash.Hour),699) + Integer.IsLess(Window.Property(ArcticSplash.Hour),1800)]]]</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
+                    <aspectratio>stretch</aspectratio>
                     <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/tokyo/layers/09-lights-v2/autumn/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>![[String.IsEqual(Window.Property(ArcticSplash.Weather),clear) | String.IsEqual(Window.Property(ArcticSplash.Weather),partlycloudy)]]</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/shared/conditions/$INFO[Window.Property(ArcticSplash.Conditions)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="$INFO[Window.Property(ArcticSplash.ConditionsColor)]" diffuse="" background="true">special://home/addons/screensaver.arctic.splash/resources/media/white.png</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="group">
@@ -3238,27 +3272,33 @@
                 <animation effect="fade" start="0" end="100" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Visible</animation>
                 <animation effect="fade" start="100" end="0" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Hidden</animation>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/tokyo/scenery/winter.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/tokyo/layers/05-scenery-v5/winter/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/tokyo/layers/05-scenery-v5/winter/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>[[![Integer.IsGreater(Window.Property(ArcticSplash.Hour),99) + Integer.IsLess(Window.Property(ArcticSplash.Hour),500)] + ![Integer.IsGreater(Window.Property(ArcticSplash.Hour),699) + Integer.IsLess(Window.Property(ArcticSplash.Hour),1800)]]]</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
+                    <aspectratio>stretch</aspectratio>
                     <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/tokyo/layers/09-lights-v2/winter/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>![[String.IsEqual(Window.Property(ArcticSplash.Weather),clear) | String.IsEqual(Window.Property(ArcticSplash.Weather),partlycloudy)]]</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/shared/conditions/$INFO[Window.Property(ArcticSplash.Conditions)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="$INFO[Window.Property(ArcticSplash.ConditionsColor)]" diffuse="" background="true">special://home/addons/screensaver.arctic.splash/resources/media/white.png</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="group">
@@ -4486,8 +4526,8 @@
                         <effect type="fade" start="100" end="0" time="220" delay="1250" />
                         <effect type="fade" start="100" end="100" time="10000" />
                     </animation>
-                    <width>1920</width>
-                    <height>1080</height>
+                    <width>100%</width>
+                    <height>100%</height>
                 </control>
                 <control type="image">
                     <aspectratio align="center" aligny="center">scale</aspectratio>
@@ -4498,8 +4538,8 @@
                         <effect type="fade" start="100" end="0" time="220" delay="1530" />
                         <effect type="fade" start="100" end="100" time="10000" />
                     </animation>
-                    <width>1920</width>
-                    <height>1080</height>
+                    <width>100%</width>
+                    <height>100%</height>
                 </control>
             </control>
             <control type="group">
@@ -4513,8 +4553,8 @@
                         <effect type="fade" start="100" end="0" time="220" delay="1250" />
                         <effect type="fade" start="100" end="100" time="5000" />
                     </animation>
-                    <width>1920</width>
-                    <height>1080</height>
+                    <width>100%</width>
+                    <height>100%</height>
                 </control>
                 <control type="image">
                     <aspectratio align="center" aligny="center">scale</aspectratio>
@@ -4525,8 +4565,8 @@
                         <effect type="fade" start="100" end="0" time="220" delay="1530" />
                         <effect type="fade" start="100" end="100" time="5000" />
                     </animation>
-                    <width>1920</width>
-                    <height>1080</height>
+                    <width>100%</width>
+                    <height>100%</height>
                 </control>
             </control>
             <control type="group">
@@ -5338,18 +5378,22 @@
         <control type="group">
             <visible>[[String.IsEqual(Window.Property(ArcticSplash.Scene),countryside)]]</visible>
             <control type="image">
+                <visible>true</visible>
+                <left>0</left>
                 <top>0</top>
                 <width>1920</width>
                 <height>1080</height>
-                <aspectratio align="center" aligny="center">scale</aspectratio>
+                <aspectratio>stretch</aspectratio>
                 <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/01-sky-horizon/$INFO[Window.Property(ArcticSplash.SkyHour)].jpg</texture>
                 <fadetime>400</fadetime>
             </control>
             <control type="image">
+                <visible>true</visible>
+                <left>0</left>
                 <top>0</top>
                 <width>1920</width>
                 <height>1080</height>
-                <aspectratio align="center" aligny="center">scale</aspectratio>
+                <aspectratio>stretch</aspectratio>
                 <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/02-sun-moon-horizon/$INFO[Window.Property(ArcticSplash.Hour)].webp</texture>
                 <fadetime>400</fadetime>
             </control>
@@ -5589,8 +5633,8 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
@@ -5601,8 +5645,8 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
                 <control type="group">
@@ -5616,8 +5660,8 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
@@ -5628,16 +5672,18 @@
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
             </control>
             <control type="image">
+                <visible>[[[Integer.IsGreater(Window.Property(ArcticSplash.Hour),499) + Integer.IsLess(Window.Property(ArcticSplash.Hour),800)] | [Integer.IsGreater(Window.Property(ArcticSplash.Hour),1699) + Integer.IsLess(Window.Property(ArcticSplash.Hour),2000)]]]</visible>
+                <left>0</left>
                 <top>0</top>
                 <width>1920</width>
                 <height>1080</height>
-                <aspectratio align="center" aligny="center">scale</aspectratio>
+                <aspectratio>stretch</aspectratio>
                 <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/04-sunset-sunrise-directional/$INFO[Window.Property(ArcticSplash.GlowHour)].webp</texture>
                 <fadetime>400</fadetime>
             </control>
@@ -5646,40 +5692,48 @@
                 <animation effect="fade" start="0" end="100" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Visible</animation>
                 <animation effect="fade" start="100" end="0" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Hidden</animation>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/landscape/spring.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/09-lighting-v3/spring/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/09-lighting-v3/spring/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/spring.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/spring/$INFO[Window.Property(ArcticSplash.BaseWeather)]/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/spring/$INFO[Window.Property(ArcticSplash.BaseWeather)]/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="group">
                     <animation effect="slide" start="-5,0" end="5,0" time="1400" tween="sine" easing="inout" pulse="true" condition="[[String.IsEqual(Window.Property(ArcticSplash.Scene),countryside)]]" reversible="false">Conditional</animation>
                     <control type="image">
-                        <top>0</top>
-                        <width>1920</width>
-                        <height>1080</height>
-                        <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/pond/spring-0.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/spring/$INFO[Window.Property(ArcticSplash.TimeHour)]-0.webp</texture>
+                        <visible>true</visible>
+                        <left>870</left>
+                        <top>630</top>
+                        <width>1000</width>
+                        <height>230</height>
+                        <aspectratio>stretch</aspectratio>
+                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/spring/$INFO[Window.Property(ArcticSplash.TimeHour)]-0.webp</texture>
                         <fadetime>400</fadetime>
                     </control>
                 </control>
                 <control type="group">
                     <animation effect="slide" start="5,0" end="-5,0" time="1800" tween="sine" easing="inout" pulse="true" condition="[[String.IsEqual(Window.Property(ArcticSplash.Scene),countryside)]]" reversible="false">Conditional</animation>
                     <control type="image">
-                        <top>0</top>
-                        <width>1920</width>
-                        <height>1080</height>
-                        <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/pond/spring-1.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/spring/$INFO[Window.Property(ArcticSplash.TimeHour)]-1.webp</texture>
+                        <visible>true</visible>
+                        <left>870</left>
+                        <top>630</top>
+                        <width>1000</width>
+                        <height>230</height>
+                        <aspectratio>stretch</aspectratio>
+                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/spring/$INFO[Window.Property(ArcticSplash.TimeHour)]-1.webp</texture>
                         <fadetime>400</fadetime>
                     </control>
                 </control>
@@ -5700,70 +5754,74 @@
                     <visible>[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + ![[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]</visible>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/spring.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/spring/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/spring/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + ![[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1200" />
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="b3ffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/spring.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/spring/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="b3ffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/spring/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + ![[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1480" />
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
                 <control type="group">
                     <visible>[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + [[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]</visible>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/spring.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/spring/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/spring/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + [[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1200" />
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="b3ffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/spring.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/spring/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="b3ffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/spring/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + [[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1480" />
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/foreground/spring.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/07-foreground-v3/spring/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/07-foreground-v3/spring/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>![[String.IsEqual(Window.Property(ArcticSplash.Weather),clear) | String.IsEqual(Window.Property(ArcticSplash.Weather),partlycloudy)]]</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/shared/conditions/$INFO[Window.Property(ArcticSplash.Conditions)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="$INFO[Window.Property(ArcticSplash.ConditionsColor)]" diffuse="" background="true">special://home/addons/screensaver.arctic.splash/resources/media/white.png</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="group">
@@ -5813,40 +5871,48 @@
                 <animation effect="fade" start="0" end="100" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Visible</animation>
                 <animation effect="fade" start="100" end="0" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Hidden</animation>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/landscape/summer.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/09-lighting-v3/summer/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/09-lighting-v3/summer/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/summer.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/summer/$INFO[Window.Property(ArcticSplash.BaseWeather)]/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/summer/$INFO[Window.Property(ArcticSplash.BaseWeather)]/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="group">
                     <animation effect="slide" start="-5,0" end="5,0" time="1400" tween="sine" easing="inout" pulse="true" condition="[[String.IsEqual(Window.Property(ArcticSplash.Scene),countryside)]]" reversible="false">Conditional</animation>
                     <control type="image">
-                        <top>0</top>
-                        <width>1920</width>
-                        <height>1080</height>
-                        <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/pond/summer-0.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/summer/$INFO[Window.Property(ArcticSplash.TimeHour)]-0.webp</texture>
+                        <visible>true</visible>
+                        <left>870</left>
+                        <top>630</top>
+                        <width>1000</width>
+                        <height>230</height>
+                        <aspectratio>stretch</aspectratio>
+                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/summer/$INFO[Window.Property(ArcticSplash.TimeHour)]-0.webp</texture>
                         <fadetime>400</fadetime>
                     </control>
                 </control>
                 <control type="group">
                     <animation effect="slide" start="5,0" end="-5,0" time="1800" tween="sine" easing="inout" pulse="true" condition="[[String.IsEqual(Window.Property(ArcticSplash.Scene),countryside)]]" reversible="false">Conditional</animation>
                     <control type="image">
-                        <top>0</top>
-                        <width>1920</width>
-                        <height>1080</height>
-                        <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/pond/summer-1.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/summer/$INFO[Window.Property(ArcticSplash.TimeHour)]-1.webp</texture>
+                        <visible>true</visible>
+                        <left>870</left>
+                        <top>630</top>
+                        <width>1000</width>
+                        <height>230</height>
+                        <aspectratio>stretch</aspectratio>
+                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/summer/$INFO[Window.Property(ArcticSplash.TimeHour)]-1.webp</texture>
                         <fadetime>400</fadetime>
                     </control>
                 </control>
@@ -5867,70 +5933,74 @@
                     <visible>[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + ![[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]</visible>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/summer.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/summer/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/summer/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + ![[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1200" />
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="b3ffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/summer.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/summer/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="b3ffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/summer/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + ![[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1480" />
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
                 <control type="group">
                     <visible>[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + [[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]</visible>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/summer.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/summer/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/summer/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + [[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1200" />
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="b3ffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/summer.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/summer/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="b3ffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/summer/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + [[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1480" />
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/foreground/summer.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/07-foreground-v3/summer/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/07-foreground-v3/summer/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>![[String.IsEqual(Window.Property(ArcticSplash.Weather),clear) | String.IsEqual(Window.Property(ArcticSplash.Weather),partlycloudy)]]</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/shared/conditions/$INFO[Window.Property(ArcticSplash.Conditions)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="$INFO[Window.Property(ArcticSplash.ConditionsColor)]" diffuse="" background="true">special://home/addons/screensaver.arctic.splash/resources/media/white.png</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="group">
@@ -5980,40 +6050,48 @@
                 <animation effect="fade" start="0" end="100" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Visible</animation>
                 <animation effect="fade" start="100" end="0" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Hidden</animation>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/landscape/autumn.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/09-lighting-v3/autumn/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/09-lighting-v3/autumn/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/autumn.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/autumn/$INFO[Window.Property(ArcticSplash.BaseWeather)]/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/autumn/$INFO[Window.Property(ArcticSplash.BaseWeather)]/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="group">
                     <animation effect="slide" start="-5,0" end="5,0" time="1400" tween="sine" easing="inout" pulse="true" condition="[[String.IsEqual(Window.Property(ArcticSplash.Scene),countryside)]]" reversible="false">Conditional</animation>
                     <control type="image">
-                        <top>0</top>
-                        <width>1920</width>
-                        <height>1080</height>
-                        <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/pond/autumn-0.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/autumn/$INFO[Window.Property(ArcticSplash.TimeHour)]-0.webp</texture>
+                        <visible>true</visible>
+                        <left>870</left>
+                        <top>630</top>
+                        <width>1000</width>
+                        <height>230</height>
+                        <aspectratio>stretch</aspectratio>
+                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/autumn/$INFO[Window.Property(ArcticSplash.TimeHour)]-0.webp</texture>
                         <fadetime>400</fadetime>
                     </control>
                 </control>
                 <control type="group">
                     <animation effect="slide" start="5,0" end="-5,0" time="1800" tween="sine" easing="inout" pulse="true" condition="[[String.IsEqual(Window.Property(ArcticSplash.Scene),countryside)]]" reversible="false">Conditional</animation>
                     <control type="image">
-                        <top>0</top>
-                        <width>1920</width>
-                        <height>1080</height>
-                        <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/pond/autumn-1.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/autumn/$INFO[Window.Property(ArcticSplash.TimeHour)]-1.webp</texture>
+                        <visible>true</visible>
+                        <left>870</left>
+                        <top>630</top>
+                        <width>1000</width>
+                        <height>230</height>
+                        <aspectratio>stretch</aspectratio>
+                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/autumn/$INFO[Window.Property(ArcticSplash.TimeHour)]-1.webp</texture>
                         <fadetime>400</fadetime>
                     </control>
                 </control>
@@ -6034,70 +6112,74 @@
                     <visible>[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + ![[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]</visible>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/autumn.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/autumn/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/autumn/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + ![[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1200" />
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="b3ffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/autumn.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/autumn/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="b3ffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/autumn/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + ![[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1480" />
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
                 <control type="group">
                     <visible>[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + [[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]</visible>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/autumn.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/autumn/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/autumn/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + [[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1200" />
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="b3ffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/autumn.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/autumn/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="b3ffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/autumn/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + [[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1480" />
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/foreground/autumn.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/07-foreground-v3/autumn/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/07-foreground-v3/autumn/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>![[String.IsEqual(Window.Property(ArcticSplash.Weather),clear) | String.IsEqual(Window.Property(ArcticSplash.Weather),partlycloudy)]]</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/shared/conditions/$INFO[Window.Property(ArcticSplash.Conditions)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="$INFO[Window.Property(ArcticSplash.ConditionsColor)]" diffuse="" background="true">special://home/addons/screensaver.arctic.splash/resources/media/white.png</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="group">
@@ -6147,40 +6229,48 @@
                 <animation effect="fade" start="0" end="100" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Visible</animation>
                 <animation effect="fade" start="100" end="0" delay="0" time="400" tween="sine" easing="in" reversible="false" condition="true">Hidden</animation>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/landscape/winter.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/09-lighting-v3/winter/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/09-lighting-v3/winter/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/winter.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/winter/$INFO[Window.Property(ArcticSplash.BaseWeather)]/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/winter/$INFO[Window.Property(ArcticSplash.BaseWeather)]/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="group">
                     <animation effect="slide" start="-5,0" end="5,0" time="1400" tween="sine" easing="inout" pulse="true" condition="[[String.IsEqual(Window.Property(ArcticSplash.Scene),countryside)]]" reversible="false">Conditional</animation>
                     <control type="image">
-                        <top>0</top>
-                        <width>1920</width>
-                        <height>1080</height>
-                        <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/pond/winter-0.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/winter/$INFO[Window.Property(ArcticSplash.TimeHour)]-0.webp</texture>
+                        <visible>true</visible>
+                        <left>870</left>
+                        <top>630</top>
+                        <width>1000</width>
+                        <height>230</height>
+                        <aspectratio>stretch</aspectratio>
+                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/winter/$INFO[Window.Property(ArcticSplash.TimeHour)]-0.webp</texture>
                         <fadetime>400</fadetime>
                     </control>
                 </control>
                 <control type="group">
                     <animation effect="slide" start="5,0" end="-5,0" time="1800" tween="sine" easing="inout" pulse="true" condition="[[String.IsEqual(Window.Property(ArcticSplash.Scene),countryside)]]" reversible="false">Conditional</animation>
                     <control type="image">
-                        <top>0</top>
-                        <width>1920</width>
-                        <height>1080</height>
-                        <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/pond/winter-1.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/winter/$INFO[Window.Property(ArcticSplash.TimeHour)]-1.webp</texture>
+                        <visible>true</visible>
+                        <left>870</left>
+                        <top>630</top>
+                        <width>1000</width>
+                        <height>230</height>
+                        <aspectratio>stretch</aspectratio>
+                        <texture colordiffuse="$INFO[Window.Property(ArcticSplash.RippleColor)]" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/effects/pond-v3/winter/$INFO[Window.Property(ArcticSplash.TimeHour)]-1.webp</texture>
                         <fadetime>400</fadetime>
                     </control>
                 </control>
@@ -6201,70 +6291,74 @@
                     <visible>[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + ![[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]</visible>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/winter.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/winter/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/winter/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + ![[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1200" />
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="b3ffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/winter.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/winter/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="b3ffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/winter/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + ![[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1480" />
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="10000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
                 <control type="group">
                     <visible>[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + [[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]</visible>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/winter.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/winter/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/winter/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + [[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1200" />
                             <effect type="fade" start="100" end="0" time="220" delay="1250" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                     <control type="image">
                         <aspectratio align="center" aligny="center">scale</aspectratio>
-                        <texture colordiffuse="b3ffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/water/winter.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/winter/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                        <texture colordiffuse="b3ffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/06-water-v3/winter/thunderstorm/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                         <fadetime>400</fadetime>
                         <animation type="Conditional" condition="[[[String.IsEqual(Window.Property(ArcticSplash.Weather),thunderstorm) | [String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]] + [[[String.IsEqual(Window.Property(ArcticSplash.Weather),severethunderstorm)]]]" reversible="false" loop="true">
                             <effect type="fade" start="0" end="100" time="30" delay="1480" />
                             <effect type="fade" start="100" end="0" time="220" delay="1530" />
                             <effect type="fade" start="100" end="100" time="5000" />
                         </animation>
-                        <width>1920</width>
-                        <height>1080</height>
+                        <width>100%</width>
+                        <height>100%</height>
                     </control>
                 </control>
                 <control type="image">
+                    <visible>true</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="special://home/addons/resource.images.arctic.splash/resources/masks/countryside/foreground/winter.webp" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/07-foreground-v3/winter/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/scenes/countryside/layers/07-foreground-v3/winter/$INFO[Window.Property(ArcticSplash.TimeHour)].webp</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="image">
+                    <visible>![[String.IsEqual(Window.Property(ArcticSplash.Weather),clear) | String.IsEqual(Window.Property(ArcticSplash.Weather),partlycloudy)]]</visible>
+                    <left>0</left>
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <aspectratio align="center" aligny="center">scale</aspectratio>
-                    <texture colordiffuse="ffffffff" diffuse="" background="true">special://home/addons/resource.images.arctic.splash/resources/shared/conditions/$INFO[Window.Property(ArcticSplash.Conditions)].webp</texture>
+                    <aspectratio>stretch</aspectratio>
+                    <texture colordiffuse="$INFO[Window.Property(ArcticSplash.ConditionsColor)]" diffuse="" background="true">special://home/addons/screensaver.arctic.splash/resources/media/white.png</texture>
                     <fadetime>400</fadetime>
                 </control>
                 <control type="group">
@@ -7492,8 +7586,8 @@
                         <effect type="fade" start="100" end="0" time="220" delay="1250" />
                         <effect type="fade" start="100" end="100" time="10000" />
                     </animation>
-                    <width>1920</width>
-                    <height>1080</height>
+                    <width>100%</width>
+                    <height>100%</height>
                 </control>
                 <control type="image">
                     <aspectratio align="center" aligny="center">scale</aspectratio>
@@ -7504,8 +7598,8 @@
                         <effect type="fade" start="100" end="0" time="220" delay="1530" />
                         <effect type="fade" start="100" end="100" time="10000" />
                     </animation>
-                    <width>1920</width>
-                    <height>1080</height>
+                    <width>100%</width>
+                    <height>100%</height>
                 </control>
             </control>
             <control type="group">
@@ -7519,8 +7613,8 @@
                         <effect type="fade" start="100" end="0" time="220" delay="1250" />
                         <effect type="fade" start="100" end="100" time="5000" />
                     </animation>
-                    <width>1920</width>
-                    <height>1080</height>
+                    <width>100%</width>
+                    <height>100%</height>
                 </control>
                 <control type="image">
                     <aspectratio align="center" aligny="center">scale</aspectratio>
@@ -7531,8 +7625,8 @@
                         <effect type="fade" start="100" end="0" time="220" delay="1530" />
                         <effect type="fade" start="100" end="100" time="5000" />
                     </animation>
-                    <width>1920</width>
-                    <height>1080</height>
+                    <width>100%</width>
+                    <height>100%</height>
                 </control>
             </control>
             <control type="group">

@@ -26,6 +26,9 @@ WEATHER_CODES = {
     'snow': {5, 7, 13, 14, 15, 16, 41, 42, 43, 46},
     'cloud': {26, 27, 28}, 'partlycloudy': {29, 30, 44},
 }
+# Countryside/Tokyo weather veils are flat tints of white.png; clear weather hides the veil.
+CONDITIONS_COLORS = {'storm': '6e10192f', 'rain': '4a1a263c', 'snow': '3060738a',
+                     'hazy': '28c3c2b3', 'cloud': '2b2c3748'}
 
 
 def current_states(now, region, weather_code):
@@ -87,7 +90,7 @@ def render_properties(values):
                   else 'snow' if weather == 'snow' else 'hazy' if weather == 'hazy' else 'cloud' if base == 'cloud' else 'none')
     return {
         'Season': season, 'Hour': hour, 'Weather': weather, 'Scene': values['scene'],
-        'BaseWeather': base, 'Conditions': conditions, 'SkyHour': sky_hour,
+        'BaseWeather': base, 'ConditionsColor': CONDITIONS_COLORS.get(conditions, ''), 'SkyHour': sky_hour,
         'CloudHour': cloud_hour, 'GlowHour': glow_hour,
         'ConditionsHour': '0000' if base == 'clear' else sky_hour,
         'TimeHour': time_hour, 'Sky': ROOT + 'layers/01-sky/' + sky_hour + '.jpg',
