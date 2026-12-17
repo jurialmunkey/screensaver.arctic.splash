@@ -1,6 +1,6 @@
 # Arctic Splash screensaver
 
-Install `screensaver.arctic.splash-1.1.0.zip` using Kodi's **Add-ons → Install
+Install `screensaver.arctic.splash-1.1.2.zip` using Kodi's **Add-ons → Install
 from zip file**, then select **Arctic Splash** in **Settings → Interface →
 Screensaver**. Requires `resource.images.arctic.splash` 1.2.0 or later.
 The active skin does not need to be Arctic Fuse 3.
