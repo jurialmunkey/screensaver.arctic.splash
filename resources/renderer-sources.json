@@ -1,21 +1,20 @@
 {
   "source": "skin.arctic.fuse.3",
-  "version": "3.8.0",
+  "version": "3.8.3",
   "files": {
     "1080i/Custom_1191_Test.xml": "556ef8b3f3c593ca83408046f1dda9e8cc414f67ad74c9f094793691eb16f7ec",
-    "1080i/Includes_Animations.xml": "ef1f7e7074243b8205e27d07e3d93c4d7d2fc6e534aeac0bac3c1a4d4572577f",
     "1080i/Includes_Constants.xml": "d9bb103dfc1caa674e2eb89f79488552df2d7871d3ff6aacf60c4053f581e4c0",
-    "1080i/Includes_Expressions.xml": "43a9cd393ae663a306d98bc08617f6042f0493723fb2cd71fcdced3df3eba677",
+    "1080i/Includes_Expressions.xml": "be7cfa37f6d50f35b4bcddb6531e3f9cca2ffcad3dd38ede1d0084faaeddb63f",
     "1080i/Includes_SeasonalThemes.xml": "bd5feb02f2ca62e2b1b586894718a6e1589aa2def0fe9762558dc22c4d540c93",
-    "1080i/Includes_StartUp.xml": "ee2c8dd02bab5d535833109d153dbe189df999304d4a15c5a4eb725ec2fc483d",
-    "1080i/Includes_StartUp_Clouds.xml": "c6b8d5025ce213df3bd988a1d673864b5dc0caad9485656f600c1a351253d1e8",
-    "1080i/Includes_StartUp_Foliage.xml": "c29e155d113758ed4a965a1376af58c435fea705eb00321df5c7c2fe8c173cc6",
-    "1080i/Includes_StartUp_Scene_Layers.xml": "a4424c696800a1207d7f00856272955553868fb378b757b05c307ff91047a147",
+    "1080i/Includes_StartUp.xml": "934bc7d0768e3a3fa8f0f5bda14abed493aa4108cd39a632a2d81a43066f4507",
+    "1080i/Includes_StartUp_Clouds.xml": "888d90cba12da2466c88d6d2a7cd778b5b352ecf0b5f51af529218af6d7b751e",
+    "1080i/Includes_StartUp_Foliage.xml": "59809b37e7f0192e5f505bf90a41f81bbde67d27989340e2e2829efcfdb4dba3",
+    "1080i/Includes_StartUp_Scene_Layers.xml": "65dac06d559607c26e68f5ed0219c5fa1bcebd92f923994bb787fd8e87a21261",
     "1080i/Includes_StartUp_Scenes.xml": "19ca7c1fcc8c51bed0c57eff98d43a0eda7c2806ef5bb4bd653c5ee247579a2a",
     "1080i/Includes_StartUp_Test.xml": "597fb457e1992335940a2d69381a018b8bc1d6de8f2659e6acc294f3a9150d3f",
-    "1080i/Includes_StartUp_Test_Countryside.xml": "746af006065d88448ef3b268ebf930e774993628e5b9ef172cb210c4514211d5",
+    "1080i/Includes_StartUp_Test_Countryside.xml": "3c7ca9f8540ab43494600641ea3fbe8ed8bd75e418da2fb2f0b5183bb52bb51e",
     "1080i/Includes_StartUp_Test_Layers.xml": "59fbfa328cc800d22bbe5708a952c22a2d80f6a3c6b414c17ee4d68a544a5066",
-    "1080i/Includes_StartUp_Test_Tokyo.xml": "d46821bda16b9e6ea3d2c159efcf0bfd58e9053beeb76a043a75197f9d75654c",
-    "1080i/Includes_StartUp_Weather.xml": "6715ce09c10ff42c8f45d10301eecfd822110a59a7a37ed399b9309115e55ae9"
+    "1080i/Includes_StartUp_Test_Tokyo.xml": "bb7b4ed2ae150c411619c080acaf64a88f2c389ed203ab4710bf757f0c4c88c1",
+    "1080i/Includes_StartUp_Weather.xml": "f5b60b3c1b7ca2bf6242d099da6438f08afb0a3164afca9ff25a4e84616ba17d"
   }
 }
