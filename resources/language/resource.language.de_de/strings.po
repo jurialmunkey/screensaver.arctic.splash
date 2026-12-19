@@ -1,0 +1,236 @@
+msgid ""
+msgstr ""
+"Language: de_de\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "#32000"
+msgid "Arctic Splash"
+msgstr "Arctic Splash"
+
+msgctxt "#32001"
+msgid "Seasons"
+msgstr "Jahreszeiten"
+
+msgctxt "#32002"
+msgid "Auto advances one season every minute. Current follows the local date and Kodi region. Random chooses once on start. Specific keeps your selected season."
+msgstr "'Automatisch' wechselt jede Minute zur nächsten Jahreszeit. 'Aktuell' richtet sich nach dem lokalen Datum und der Kodi-Region. 'Zufällig' wählt beim Start eine Jahreszeit aus. 'Fest' behält die ausgewählte Jahreszeit bei."
+
+msgctxt "#32003"
+msgid "Auto"
+msgstr "Automatisch"
+
+msgctxt "#32004"
+msgid "Current"
+msgstr "Aktuell"
+
+msgctxt "#32005"
+msgid "Random"
+msgstr "Zufällig"
+
+msgctxt "#32006"
+msgid "Specific"
+msgstr "Fest"
+
+msgctxt "#32007"
+msgid "Specific season"
+msgstr "Bestimmte Jahreszeit"
+
+msgctxt "#32008"
+msgid "Summer"
+msgstr "Sommer"
+
+msgctxt "#32009"
+msgid "Autumn"
+msgstr "Herbst"
+
+msgctxt "#32010"
+msgid "Winter"
+msgstr "Winter"
+
+msgctxt "#32011"
+msgid "Spring"
+msgstr "Frühling"
+
+msgctxt "#32012"
+msgid "Scenes"
+msgstr "Szenen"
+
+msgctxt "#32013"
+msgid "Auto advances to the next scene every two minutes. Random chooses once on start. Specific keeps your selected scene."
+msgstr "'Automatisch' wechselt alle zwei Minuten zur nächsten Szene. 'Zufällig' wählt beim Start eine Szene aus. 'Fest' behält die ausgewählte Szene bei."
+
+msgctxt "#32014"
+msgid "Specific scene"
+msgstr "Feste Szene"
+
+msgctxt "#32015"
+msgid "Mount Fuji"
+msgstr "Berg Fuji"
+
+msgctxt "#32016"
+msgid "Japanese countryside"
+msgstr "Japanische Landschaft"
+
+msgctxt "#32017"
+msgid "Tokyo café"
+msgstr "Café in Tokio"
+
+msgctxt "#32018"
+msgid "Time"
+msgstr "Uhrzeit"
+
+msgctxt "#32019"
+msgid "Auto advances one hour every ten seconds. Current follows the local clock. Random chooses once on start. Specific keeps your selected hour."
+msgstr "'Automatisch' springt alle zehn Sekunden eine Stunde weiter. 'Aktuell' richtet sich nach der lokalen Uhrzeit. 'Zufällig' wählt beim Start eine Uhrzeit aus. 'Fest' behält die ausgewählte Stunde bei."
+
+msgctxt "#32020"
+msgid "Specific time"
+msgstr "Feste Uhrzeit"
+
+msgctxt "#32021"
+msgid "00:00"
+msgstr "00:00"
+
+msgctxt "#32022"
+msgid "01:00"
+msgstr "01:00"
+
+msgctxt "#32023"
+msgid "02:00"
+msgstr "02:00"
+
+msgctxt "#32024"
+msgid "03:00"
+msgstr "03:00"
+
+msgctxt "#32025"
+msgid "04:00"
+msgstr "04:00"
+
+msgctxt "#32026"
+msgid "05:00"
+msgstr "05:00"
+
+msgctxt "#32027"
+msgid "06:00"
+msgstr "06:00"
+
+msgctxt "#32028"
+msgid "07:00"
+msgstr "07:00"
+
+msgctxt "#32029"
+msgid "08:00"
+msgstr "08:00"
+
+msgctxt "#32030"
+msgid "09:00"
+msgstr "09:00"
+
+msgctxt "#32031"
+msgid "10:00"
+msgstr "10:00"
+
+msgctxt "#32032"
+msgid "11:00"
+msgstr "11:00"
+
+msgctxt "#32033"
+msgid "12:00"
+msgstr "12:00"
+
+msgctxt "#32034"
+msgid "13:00"
+msgstr "13:00"
+
+msgctxt "#32035"
+msgid "14:00"
+msgstr "14:00"
+
+msgctxt "#32036"
+msgid "15:00"
+msgstr "15:00"
+
+msgctxt "#32037"
+msgid "16:00"
+msgstr "16:00"
+
+msgctxt "#32038"
+msgid "17:00"
+msgstr "17:00"
+
+msgctxt "#32039"
+msgid "18:00"
+msgstr "18:00"
+
+msgctxt "#32040"
+msgid "19:00"
+msgstr "19:00"
+
+msgctxt "#32041"
+msgid "20:00"
+msgstr "20:00"
+
+msgctxt "#32042"
+msgid "21:00"
+msgstr "21:00"
+
+msgctxt "#32043"
+msgid "22:00"
+msgstr "22:00"
+
+msgctxt "#32044"
+msgid "23:00"
+msgstr "23:00"
+
+msgctxt "#32045"
+msgid "Weather"
+msgstr "Wetter"
+
+msgctxt "#32046"
+msgid "Auto advances every thirty seconds. Current follows Kodi weather, using clear when unavailable. Random chooses once on start. Specific keeps your selected weather."
+msgstr "'Automatisch' wechselt alle 30 Sekunden zum nächsten Wetterzustand. 'Aktuell' richtet sich nach dem Kodi-Wetter. Falls keine Wetterdaten verfügbar sind, wird sonniges Wetter verwendet. 'Zufällig' wählt beim Start einen Wetterzustand aus. 'Fest' behält die ausgewählte Einstellung bei."
+
+msgctxt "#32047"
+msgid "Specific weather"
+msgstr "Bestimmtes Wetter"
+
+msgctxt "#32048"
+msgid "Clear"
+msgstr "Klar"
+
+msgctxt "#32049"
+msgid "Partly cloudy"
+msgstr "Teilweise bewölkt"
+
+msgctxt "#32050"
+msgid "Cloudy"
+msgstr "Bewölkt"
+
+msgctxt "#32051"
+msgid "Windy"
+msgstr "Windig"
+
+msgctxt "#32052"
+msgid "Rain"
+msgstr "Regen"
+
+msgctxt "#32053"
+msgid "Heavy rain"
+msgstr "Starker Regen"
+
+msgctxt "#32054"
+msgid "Snow"
+msgstr "Schnee"
+
+msgctxt "#32055"
+msgid "Thunderstorm"
+msgstr "Gewitter"
+
+msgctxt "#32056"
+msgid "Severe thunderstorm"
+msgstr "Schweres Gewitter"
+
+msgctxt "#32057"
+msgid "Hazy"
+msgstr "Diesig"
